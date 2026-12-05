@@ -1,3 +1,11 @@
-# SHIEP-OS26-G9-FS
-上海电力大学操作系统课程第九组，负责 Linux 文件管理。
-Group 9 project for the Operating Systems course, focusing on Linux file management.
+# SHIEPOS26G9
+
+上海电力大学操作系统课程第9组课堂分享，主题是Linux文件管理。
+
+## 分享目录
+
+| 内容 | 主题 |
+| --- | --- |
+| [课堂回顾](./pre/%E8%AF%BE%E5%A0%82%E5%9B%9E%E9%A1%BE/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B2024221_%E7%AC%AC9%E7%BB%84_%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86_%E8%AF%BE%E5%A0%82%E5%9B%9E%E9%A1%BE.pptx) | 文件管理知识点 |
+| [实验讲解](./pre/%E5%AE%9E%E9%AA%8C%E8%AE%B2%E8%A7%A3/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B2024221_%E7%AC%AC9%E7%BB%84_%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%86_%E5%AE%9E%E9%AA%8C%E8%AE%B2%E8%A7%A3.pptx) | 文件管理实验操作 |
+| [拓展实验](./pre/%E6%8B%93%E5%B1%95%E5%AE%9E%E9%AA%8C/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B2024221_%E7%AC%AC9%E7%BB%84_Docker%E5%AE%B9%E5%99%A8%E8%99%9A%E6%8B%9F%E5%8C%96%E6%8A%80%E6%9C%AF_%E6%8B%93%E5%B1%95%E5%AE%9E%E9%AA%8C.pptx) | Docker容器虚拟化技术 |
